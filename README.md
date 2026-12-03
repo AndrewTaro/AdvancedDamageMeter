@@ -27,6 +27,9 @@ You must install the following for this mod to work:
 3. Move them to `(wows)/bin/(latest_number)/res_mods/`. So the path will look like `res_mods/PnFModsLoader.py`, etc.
 4. Done!
 
+> [!IMPORTANT]
+> Updating from an older version? Delete `res_mods/gui/unbound2/PnFMods/AdvancedDamageMeter.unbound` first. The file moved to `gui/unbound2/@ttaro/advanced_damage_meter.unbound`, and the old one left in place can break the mod.
+
 # Note on `ModSchemas/`
 
 > [!WARNING]
